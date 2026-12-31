@@ -1,5 +1,11 @@
 <!-- GitHub 프로필에서 3D 카페와 각 프로젝트의 체험, 소스로 연결한다. -->
-[![Ryucho7 · Backend Developer — 해 질 무렵, 불이 켜진 카페](./cafe.png)](https://ryucho7.github.io/cafe-3d/)
+<!-- 동작 줄이기를 선택한 방문자에게는 기존 정지 배너를 보여 준다. -->
+<a href="https://ryucho7.github.io/cafe-3d/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./cafe.png">
+    <img src="./cafe.gif" alt="Ryucho7 · Backend Developer — 별이 반짝이는 강변 카페와 고양이">
+  </picture>
+</a>
 
 ## 커피 주문부터 정산까지
 
